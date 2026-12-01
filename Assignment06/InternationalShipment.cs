@@ -33,7 +33,7 @@ namespace Assignment06
             set
             {
                 if (value >= 0)
-                    customsFee = value; // خزّن في الحقل، وليس CustomsFee
+                    customsFee = value; 
                 else
                     Console.WriteLine("Invalid customs fee, value not changed.");
             }
